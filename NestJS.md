@@ -18,6 +18,25 @@
 
 ## 구조
 
+```
+./
+├── src/
+│  ├── app.controller.spec.ts
+│  ├── app.controller.ts
+│  ├── app.module.ts
+│  ├── app.service.ts
+│  └── main.ts
+├── test/
+│  ├── app.e2e-spec.ts
+│  └── jest-e2e.json
+├── nest-cli.json
+├── package-lock.json
+├── package.json
+├── README.md
+├── tsconfig.build.json
+└── tsconfig.json
+```
+
 - module: controller, provider, middleware 등을 묶은 단위.
 - controller: 요청을 받고 응답을 반환하는 엔드포인트.
 - provider: `Injectable`한 클래스.
