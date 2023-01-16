@@ -42,3 +42,5 @@
 - provider: `Injectable`한 클래스.
   - service: 비즈니스 로직을 표현하는 provider.
 - middleware: controller가 요청을 처리하기 전에 실행되는 코드.
+- spec: 유닛 테스트 코드
+- e2e: end-to-end 테스트
