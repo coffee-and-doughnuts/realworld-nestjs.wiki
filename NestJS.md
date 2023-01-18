@@ -10,10 +10,11 @@
 
 [^1]: https://docs.nestjs.com/#philosophy
 
-### 비판
+### 의문
 
 - Node.js가 백엔드 서비스에 적합한가?
   - 싱글스레드 이벤트 드리븐보다 더 나은 동시성 모델을 고를 수 있지 않을까? (BEAM VM 혹은 JVM)
+- Service가 Injectable할 필요가 있는가?
 - TODO: 써보면서 추가하기.
 
 ## 구조
